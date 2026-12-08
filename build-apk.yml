@@ -1,4 +1,4 @@
-name: Build SpendRep APK
+name: .github/workflows/build-apk.yml
 
 on:
   push:
